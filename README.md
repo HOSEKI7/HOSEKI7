@@ -24,7 +24,7 @@
   <img src="https://visitor-badge.laobi.icu/badge?page_id=HOSEKI7.HOSEKI7&"  />
 </div>
 
-<h1 align="center">Farid Zahran</br>Software Engineer & AI Engineer (Universitas Mikroskil, Medan, CTO at NextLevel Academy)</h1>
+<h1 align="center">Farid Zahran</br>Software Engineer & AI Engineer</h1>
 
 <h2 align="left">👩‍💻  About Me</h2>
 
