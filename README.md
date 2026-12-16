@@ -26,7 +26,7 @@
 
 <h2 align="left">👩‍💻  About Me</h2>
 
-<h2 Farid Zahran - Software Engineer & AI Engineer (Universitas Mikroskil, Medan, CTO at NextLevel Academy)</h2>
+<h2 align="center">Farid Zahran - Software Engineer & AI Engineer (Universitas Mikroskil, Medan, CTO at NextLevel Academy)</h2>
 
 ###
 
